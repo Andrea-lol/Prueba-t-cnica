@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Card Interactiva KPI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="page-header">
+      <h1>Card Interactiva KPI</h1>
+      <p>Componente reutilizable que muestra métricas financieras mediante visualización rápida del rendimiento del usuario.</p>
+    </header>
+
+    <!-- DEMO GRID -->
+    <section class="demo-section">
+      <h2 class="section-title">Variantes</h2>
+      <div class="demo-grid" id="demo-grid">
+        <!-- Cards injected by JS -->
+      </div>
+    </section>
+
+    <section class="demo-section">
+      <h2 class="section-title">Tamaños</h2>
+      <div class="size-row" id="size-row"></div>
+    </section>
+
+    <section class="demo-section">
+      <h2 class="section-title">Estados</h2>
+      <div class="states-row" id="states-row"></div>
+    </section>
+  </div>
+
+  <script src="kpi-card.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>
